@@ -4,7 +4,7 @@ Install: pip install kokoro soundfile  (free, local, no API key)"""
 import argparse, json, os
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("plan"); ap.add_argument("--voice",default="bm_george")
+    ap.add_argument("plan"); ap.add_argument("--voice",default="af_heart")
     ap.add_argument("--out-dir",default="public/audio")
     a=ap.parse_args()
     plan=json.load(open(a.plan)); os.makedirs(a.out_dir,exist_ok=True)
