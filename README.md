@@ -1,5 +1,7 @@
 # free-story-clips
 
+![Heart Forest example made with free-story-clips](preview.jpg)
+
 Make vertical animated story videos from any script. **100% free stack.**
 
 - Kokoro local English TTS (no API key, no paid voice)
