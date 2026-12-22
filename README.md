@@ -36,3 +36,6 @@ python scripts/qa_video.py out/final.mp4
 Always log assets in `assets/LICENSES.md`. See `references/cc0-checklist.md`.
 
 Based on the MIT-licensed ricks-clip skill by JosuaZxz. See NOTICE.
+
+## Fresh script + background diversity gate
+Every video gets a fresh script (only a user-named hook may repeat) and visibly different detailed places per scene. Preview contact sheet must pass background/floor/place diversity, including against the previous video, before rendering. Full rule in `SKILL.md`.

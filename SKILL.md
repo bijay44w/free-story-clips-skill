@@ -34,3 +34,8 @@ Fast production is not an excuse for low quality. For every scene, list the name
 6. Chunk render: `node scripts/render_chunks.mjs --workers 2 --scale 0.5` then concat + upscale. CPU: 2 workers max, instance everything, no grass shadows, cap shadow map 1024, far-grass density low.
 7. QA: `python scripts/qa_video.py out/final.mp4` (blackdetect, freezedetect, flicker frame-diff, audio levels). Fix before delivery.
 8. Deliver MP4 + contact sheet. Never publish without user approval.
+
+## Hard check: fresh script + background diversity (Dec 22, 2026)
+- Fresh script per video: never reuse lines from a previous video except a user-named hook/title phrase (e.g. "STOP GOONING"). New angle, new jokes/metaphors, new ending. If a line could be pasted from the last video, rewrite it.
+- Background diversity gate BEFORE full render: render one still per scene, build a contact sheet, and pass/fail it out loud. Every scene must differ in place, background color/sky/wall, AND ground/floor material/color from every other scene, and from the previous video's scenes. No two stills may look like the same place, same ground, or same sky. Reusing the last video's environment set with a new character/script is a fail.
+- Name each scene's place before building (e.g. beach boardwalk, kitchen, classroom, neon night street, basement, office, rooftop, snow mountain, river forest, pier sunset) and build detailed place-specific props/models for it. If the contact sheet fails diversity, rebuild scenes and re-preview. Never start the full render on a failed sheet.
