@@ -1,0 +1,32 @@
+# free-story-clips
+
+Make vertical animated story videos from any script. **100% free stack.**
+
+- Kokoro local English TTS (no API key, no paid voice)
+- Word-synced captions
+- Three.js + Remotion, 1080x1920 30fps
+- CC0-only 3D models/textures: Kenney, ambientCG, Poly Haven, Quaternius
+- Toon trees + real CC0 toon grass included
+- Chunk rendering for weak CPUs + flicker/black/freeze QA
+
+## Quick start
+```bash
+pip install kokoro soundfile
+python scripts/script_to_scenes.py examples/heart-forest.txt -o plan.json
+python scripts/kokoro_voice.py plan.json
+python scripts/cc0_fetch.py --list
+node scripts/render_chunks.mjs --help
+python scripts/qa_video.py out/final.mp4
+```
+
+## Free CC0 sources
+| Source | Use | License |
+|---|---|---|
+| kenney.nl/assets | nature, props, characters | CC0 |
+| ambientcg.com | textures, HDRIs | CC0 |
+| polyhaven.com | HDRIs, textures, models | CC0 |
+| quaternius.com | animated models | CC0 |
+
+Always log assets in `assets/LICENSES.md`. See `references/cc0-checklist.md`.
+
+Based on the MIT-licensed ricks-clip skill by JosuaZxz. See NOTICE.

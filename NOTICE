@@ -1,0 +1,8 @@
+free-story-clips
+Based on ricks-clip-skill by JosuaZxz, MIT License.
+Original: https://github.com/JosuaZxz/ricks-clip-skill
+Changes: Kokoro free local TTS instead of paid Fish Audio, CC0-only asset policy,
+toon nature kit, chunk-render optimization, flicker QA, any-script scene planner.
+
+Bundled CC0 assets: Kenney Nature Kit + ambientCG Grass001, CC0 1.0.
+See assets/cc0-grass/LICENSE.txt. No attribution required, credited anyway.
