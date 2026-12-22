@@ -1,0 +1,10 @@
+Kenney Nature Kit grass models (grass-small.glb, grass-large.glb, flower-yellow.glb, bush-small.glb)
+Author: Kenney (www.kenney.nl)
+Source pack: https://kenney.nl/assets/nature-kit
+Mirror used for download (official zip returned 403): https://github.com/Significant-Hobbies/aliveville/tree/main/web3d/public/assets/nature
+License: Creative Commons CC0 1.0 Universal (public domain)
+https://creativecommons.org/publicdomain/zero/1.0/
+Commercial use, modification and redistribution allowed, no attribution required.
+Downloaded 2026-12-22. Geometry converted to src/scene/grassLarge.json + grassSmall.json for instanced toon rendering.
+
+Also: Grass001 texture by ambientCG, CC0 1.0, source https://ambientcg.com/view?id=Grass001
