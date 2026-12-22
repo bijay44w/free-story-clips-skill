@@ -39,3 +39,17 @@ Fast production is not an excuse for low quality. For every scene, list the name
 - Fresh script per video: never reuse lines from a previous video except a user-named hook/title phrase (e.g. "STOP GOONING"). New angle, new jokes/metaphors, new ending. If a line could be pasted from the last video, rewrite it.
 - Background diversity gate BEFORE full render: render one still per scene, build a contact sheet, and pass/fail it out loud. Every scene must differ in place, background color/sky/wall, AND ground/floor material/color from every other scene, and from the previous video's scenes. No two stills may look like the same place, same ground, or same sky. Reusing the last video's environment set with a new character/script is a fail.
 - Name each scene's place before building (e.g. beach boardwalk, kitchen, classroom, neon night street, basement, office, rooftop, snow mountain, river forest, pier sunset) and build detailed place-specific props/models for it. If the contact sheet fails diversity, rebuild scenes and re-preview. Never start the full render on a failed sheet.
+
+## Animation quality rule (Dec 23, 2026)
+Stiff/static character = fail, even if backgrounds are good.
+- True 30fps character animation: never quantize character redraw to every 2nd frame (15fps). Redraw pose every frame.
+- Easing everywhere: entrance pop with ease-out-back overshoot + anticipation crouch, gestures decay with exponential easing, camera moves smootherstep. No linear/robotic motion.
+- Squash & stretch around feet pivot: crouch before jump/gesture, stretch on word pulse, landing squash on run/walk/exercise steps. Volume-preserving (sx inverse of sy).
+- Walk/run cycle: legs swing with knee lift, arms swing opposite to legs, body bob at 2x step frequency, forward lean on run. No sliding feet pose held.
+- Word-synced gestures: hands jab outward on each spoken word start (exp decay), head tilt + bob pulse on words. Mouth shapes from current word vowels: round for o/u, wide for e/i, open by vowel count; never generic sine mouth.
+- Blink with eyelid scale (smooth close/open), head tilt idle sway, breathing bob. No frozen face between lines.
+- Camera per scene, never same move twice: push-in hook, pan, descend, tracking run, final push to camera; micro handheld sway for parallax. Character big in frame (catchy), captions not covering face.
+- Gate: render 3s animation test clip + contact sheet and check motion (frame strip) BEFORE full render. If stiff, fix animation, do not render full.
+
+## Voice options
+- Default `af_heart` (female) speed 1.0 en-us. Man voice option: `am_michael` speed 1.0 en-us when user asks man voice. Never British `bm_george` unless asked. Music ducked -18dB under voice always.

@@ -39,3 +39,6 @@ Based on the MIT-licensed ricks-clip skill by JosuaZxz. See NOTICE.
 
 ## Fresh script + background diversity gate
 Every video gets a fresh script (only a user-named hook may repeat) and visibly different detailed places per scene. Preview contact sheet must pass background/floor/place diversity, including against the previous video, before rendering. Full rule in `SKILL.md`.
+
+## Animation quality + voices
+True 30fps character animation (no 15fps quantization), easing, squash & stretch, walk/run cycles, word-synced gestures/mouth shapes, smooth blink/head tilt, varied camera push/pan per scene, 3s animation test before full render. Voices: `af_heart` default, `am_michael` man voice option, never British unless asked.
