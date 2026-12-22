@@ -8,7 +8,8 @@ description: "Make 9:16 animated story Shorts/Reels from any script, 100% free: 
 Any script -> vertical animated story video. Free stack only.
 
 ## Rules
-- Voice: Kokoro TTS local, English default (`bm_george` / `af_heart`). No paid TTS. No Hindi unless user explicitly asks.
+- Voice: Kokoro TTS local, English default **`af_heart`, speed 1.0, lang `en-us`** (user-picked Dec 22, 2026; `bm_george` at speed 1.08 sounded formal/fast/bad, do not use as default). No paid TTS. No Hindi unless user explicitly asks.
+- Audio mix: voice first, music ducked **-18dB under voice** while speaking (sidechain/envelope ducking, lift ~+8dB in gaps/tail only). Voice EQ (highpass 80Hz, +3dB presence ~3kHz) + compression (3:1) + limiter, final loudness about -15 LUFS, true peak <= -1dB. Music over voice / no ducking is a fail.
 - Models/textures: CC0 only. Sources: Kenney, ambientCG, Poly Haven, Quaternius. Every asset needs `assets/LICENSES.md` entry: name, author, source URL, license, date. Reject unknown-license assets.
 - Render: Three.js scene in Remotion, 1080x1920, 30fps, captions word-synced.
 - Style: toon-shaded trees/grass (real CC0 grass models, never flat spikes/blobs), outlines, soft shadows, readable simple scenes.
@@ -26,7 +27,7 @@ Fast production is not an excuse for low quality. For every scene, list the name
 
 ## Workflow
 1. Script -> scenes: `python scripts/script_to_scenes.py examples/heart-forest.txt -o plan.json`
-2. Voice + word timing: `python scripts/kokoro_voice.py plan.json` -> `public/audio/voice.wav`, `words.json`
+2. Voice + word timing: `python scripts/kokoro_voice.py plan.json` (default `af_heart`, speed 1.0) -> `public/audio/voice.wav`, `words.json`. Retime shots/captions to the actual voice timing, never stretch voice to old timing. Mix music ducked -18dB under voice (see Rules).
 3. CC0 assets per named place/object (see Quality rule): `python scripts/cc0_fetch.py --list` / `--check assets/` (license checklist)
 4. Build scene from `templates/` (Three.js toon world, instanced trees/grass).
 5. Preview: render one still per scene, contact sheet, check every scene (place readable, real models, bright indoor, no in-scene text, detailed environment), show user.

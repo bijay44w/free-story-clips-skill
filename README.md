@@ -4,7 +4,8 @@
 
 Make vertical animated story videos from any script. **100% free stack.**
 
-- Kokoro local English TTS (no API key, no paid voice)
+- Kokoro local English TTS, default voice `af_heart` speed 1.0 (no API key, no paid voice)
+- Music ducked -18dB under voice, voice EQ/compression, about -15 LUFS
 - Word-synced captions
 - Three.js + Remotion, 1080x1920 30fps
 - CC0-only 3D models/textures: Kenney, ambientCG, Poly Haven, Quaternius
