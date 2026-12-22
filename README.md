@@ -11,6 +11,9 @@ Make vertical animated story videos from any script. **100% free stack.**
 - Toon trees + real CC0 toon grass included
 - Chunk rendering for weak CPUs + flicker/black/freeze QA
 
+## Quality rule
+Real CC0 models per named place/object (gym = gym equipment, street = car + buildings + lamps, room = bed/desk/sofa/lamp), never the same placeholder props reused across scenes. Bright indoor scenes, no in-scene text/signs (captions only), detailed environment, and a preview still checked for every scene before rendering. Different background and ground/floor in every scene, no shared green ground/sky. Full rule in `SKILL.md`.
+
 ## Quick start
 ```bash
 pip install kokoro soundfile
